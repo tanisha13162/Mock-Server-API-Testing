@@ -6,19 +6,8 @@ This project demonstrates API Testing of CRUD (Create, Read, Update, Delete) ope
 This project showcases practical API Testing skills.
 ---
 
-##  Tech Stack
-
-- Node.js  
-- Express.js  
-- Postman  
-- VS Code  
-- JSON (users.json as mock database)
-
----
-
 ## Project Structure
 
-```
 mock-server-api-testing/
 │
 ├── screenshot/
@@ -35,13 +24,12 @@ mock-server-api-testing/
 ├── package-lock.json
 ├── .gitignore
 └── README.md
-```
 
 ##  Setup Instructions
 
 ###  Clone Repository
 
-```bash
+-bash
 git clone https://github.com/tanisha13162/mock-server-api-testing.git
 cd mock-server-api-testing
 
@@ -132,10 +120,8 @@ DELETE /users/:id
 ##  Postman Collection
 
 Included in the repository:
-
-```
 mock server api testing.postman_collection.json
-```
+---
 
 
 ##  Skills Demonstrated
@@ -147,15 +133,6 @@ mock server api testing.postman_collection.json
 - JSON Data Handling  
 - GitHub Project Structuring  
 - Basic Backend Validation  
-
----
-
-## Future Enhancements
-
-- Add automated Postman test scripts  
-- Add negative test cases  
-- Integrate Newman with CI/CD  
-- Add detailed test case documentation  
 
 ---
 

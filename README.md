@@ -136,13 +136,6 @@ mock server api testing.postman_collection.json
 
 ---
 
-## Author
-
-Tanisha Bafna  
-Aspiring QA / API Tester  
-GitHub Portfolio Project  
-
----
 
 ##  Portfolio Highlights
 
@@ -150,3 +143,11 @@ GitHub Portfolio Project
 - Screenshots included  
 - Postman collection uploaded  
 - Complete CRUD coverage  
+
+## Author
+
+Tanisha Bafna  
+Aspiring QA / API Tester  
+GitHub Portfolio Project  
+
+---
